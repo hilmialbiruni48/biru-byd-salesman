@@ -1,26 +1,103 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #ffffff;
+  --surface: #f5f6f8;
+  --slate-navy: #1a2d3c;
+  --overlay: #1d1e20;
+  --ink: #0d141a;
+  --body: #1d1e20;
+  --muted: #5b6570;
+  --line: #e2e6ec;
+  --input-border: #b8c0cc;
+  --wa-green: #008361;
+  --wa-green-hover: #006c4f;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+  --color-surface: var(--surface);
+  --color-navy: var(--slate-navy);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-wa: var(--wa-green);
+  --font-sans: var(--font-montserrat), "Montserrat", Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--body);
+  font-family: var(--font-montserrat), "Montserrat", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Tactile button & card transitions inspired by refined showroom interfaces */
+.btn-press {
+  transition: transform 160ms ease, background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+.btn-press:active {
+  transform: scale(0.98);
+}
+
+.card-lift {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
+}
+.card-lift:hover {
+  transform: translateY(-2px);
+}
+
+.img-zoom {
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.group:hover .img-zoom {
+  transform: scale(1.03);
+}
+
+/* Accessible focus ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--slate-navy);
+  outline-offset: 2px;
+}
+
+/* Subtle range slider styling matching #0D141A / #1A2D3C */
+input[type="range"].showroom-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: #d5dce4;
+  outline: none;
+}
+input[type="range"].showroom-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #0d141a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(13, 20, 26, 0.35);
+  cursor: pointer;
+}
+input[type="range"].showroom-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #0d141a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(13, 20, 26, 0.35);
+  cursor: pointer;
 }
