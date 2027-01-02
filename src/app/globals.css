@@ -12,6 +12,8 @@
   --input-border: #b8c0cc;
   --wa-green: #008361;
   --wa-green-hover: #006c4f;
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-reveal: 620ms;
 }
 
 @theme inline {
@@ -100,4 +102,91 @@ input[type="range"].showroom-range::-moz-range-thumb {
   border: 2px solid #ffffff;
   box-shadow: 0 1px 4px rgba(13, 20, 26, 0.35);
   cursor: pointer;
+}
+
+/* =========================================================
+   Luxury Showroom Motion Layer (GPU transform + opacity)
+   ========================================================= */
+@keyframes heroGlideIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroMediaSettle {
+  from {
+    opacity: 0.85;
+    transform: translate3d(0, 0, 0) scale(1.1);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1.06);
+  }
+}
+
+.hero-media-enter {
+  animation: heroMediaSettle 1.1s var(--ease-luxury) both;
+}
+
+.hero-enter {
+  animation: heroGlideIn 780ms var(--ease-luxury) both;
+}
+.hero-enter-1 { animation-delay: 60ms; }
+.hero-enter-2 { animation-delay: 160ms; }
+.hero-enter-3 { animation-delay: 260ms; }
+.hero-enter-4 { animation-delay: 360ms; }
+
+/* Scroll reveal items (subtle 16px glide, once-only via IntersectionObserver) */
+.reveal-item {
+  transition:
+    opacity var(--duration-reveal) var(--ease-luxury),
+    transform var(--duration-reveal) var(--ease-luxury);
+  will-change: opacity, transform;
+}
+.reveal-up {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+}
+.reveal-fade {
+  opacity: 0;
+  transform: none;
+}
+.reveal-scale {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0) scale(0.985);
+}
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Accessibility: honor reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-media-enter,
+  .hero-enter {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .reveal-item,
+  .reveal-up,
+  .reveal-fade,
+  .reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .img-zoom,
+  .card-lift,
+  .btn-press {
+    transition: none !important;
+  }
 }

@@ -17,15 +17,15 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "https://biru-hakaauto.vercel.app"
   ),
   title: {
-    default: "BYD & Denza 2026 | Biru — Head Office HAKA AUTO",
+    default: "BYD & Danza 2026 | Biru — Head Office HAKA AUTO",
     template: "%s | Biru — HAKA AUTO",
   },
   description:
-    "Katalog resmi BYD & Denza 2026 bersama Biru (Head Office Representative & EV Advisory HAKA AUTO). Perbandingan kompetitor, simulasi kredit 50:50 & Balloon Payment, serta artikel EV terbaru.",
+    "Katalog resmi BYD & Danza 2026 bersama Biru (Head Office Representative & EV Advisory HAKA AUTO). Perbandingan kompetitor, simulasi kredit 50:50 & Balloon Payment, serta artikel EV terbaru.",
   openGraph: {
-    title: "BYD & Denza 2026 | Biru — Head Office HAKA AUTO",
+    title: "BYD & Danza 2026 | Biru — Head Office HAKA AUTO",
     description:
-      "Konsultasi pembelian BYD & Denza 2026 langsung dari Head Office HAKA AUTO (Cyber 2 Tower, Kuningan). Bandingkan model, hitung simulasi kredit, dan jadwalkan test drive.",
+      "Konsultasi pembelian BYD & Danza 2026 langsung dari Head Office HAKA AUTO (Cyber 2 Tower, Kuningan). Bandingkan model, hitung simulasi kredit, dan jadwalkan test drive.",
     type: "website",
     locale: "id_ID",
     images: [{ url: "/images/denza-z9-gt.jpg", width: 1280, height: 720 }],
@@ -39,6 +39,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" className={montserrat.variable}>
+      <head>
+        <noscript>
+          <style>{`.reveal-item{opacity:1!important;transform:none!important}.hero-enter{opacity:1!important;transform:none!important;animation:none!important}`}</style>
+        </noscript>
+      </head>
       <body className="min-h-screen flex flex-col bg-white text-[#1d1e20]">
         <a
           href="#main-content"

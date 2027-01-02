@@ -5,24 +5,25 @@ import { useMemo, useState } from "react";
 import { ArrowUpRight, SlidersHorizontal } from "lucide-react";
 import { VEHICLES, type VehicleModel } from "@/lib/vehicles";
 import { formatRupiah } from "@/lib/utils";
+import { ScrollReveal } from "./ScrollReveal";
 
-type FilterTab = "semua" | "denza" | "byd-bev" | "phev";
+type FilterTab = "semua" | "danza" | "byd-bev" | "phev";
 type SortOption = "default" | "price-asc" | "price-desc" | "range-desc";
 
 const FILTER_TABS: { id: FilterTab; label: string }[] = [
   { id: "semua", label: `Semua Model (${VEHICLES.length})` },
-  { id: "denza", label: "Denza Luxury" },
+  { id: "danza", label: "Danza Luxury" },
   { id: "byd-bev", label: "BYD BEV" },
   { id: "phev", label: "PHEV DM-i" },
 ];
 
-export function VehicleCatalog() {
+export function VehicleCatalog({ vehicles = VEHICLES }: { vehicles?: VehicleModel[] }) {
   const [filter, setFilter] = useState<FilterTab>("semua");
   const [sort, setSort] = useState<SortOption>("default");
 
   const filteredVehicles = useMemo<VehicleModel[]>(() => {
-    const base = VEHICLES.filter((v) => {
-      if (filter === "denza") return v.brand === "DENZA";
+    const base = vehicles.filter((v) => {
+      if (filter === "danza") return v.brand === "DANZA";
       if (filter === "byd-bev") return v.brand === "BYD" && v.powertrain === "BEV";
       if (filter === "phev") return v.powertrain === "PHEV DM-i";
       return true;
@@ -33,63 +34,65 @@ export function VehicleCatalog() {
     if (sort === "price-desc") sorted.sort((a, b) => b.startingPrice - a.startingPrice);
     if (sort === "range-desc") sorted.sort((a, b) => b.rangeKm - a.rangeKm);
     return sorted;
-  }, [filter, sort]);
+  }, [vehicles, filter, sort]);
 
   return (
     <section id="katalog" className="bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
         {/* Heading + Filter/Sort Bar matching Denza Pluit minimal showroom */}
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#5b6570]">
-              Katalog Resmi 2026 &middot; OTR Jakarta
-            </p>
-            <h2 className="mt-2.5 text-[30px] sm:text-[38px] font-semibold tracking-tight text-[#0d141a]">
-              Lini BYD &amp; Denza
-            </h2>
-          </div>
+        <ScrollReveal>
+          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#5b6570]">
+                Katalog Resmi 2026 &middot; OTR Jakarta
+              </p>
+              <h2 className="mt-2.5 text-[30px] sm:text-[38px] font-semibold tracking-tight text-[#0d141a]">
+                Lini BYD &amp; Danza
+              </h2>
+            </div>
 
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between lg:justify-end">
-            {/* Pill filter buttons */}
-            <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter lini kendaraan">
-              {FILTER_TABS.map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={filter === tab.id}
-                  onClick={() => setFilter(tab.id)}
-                  className={`btn-press rounded-full px-4 py-2 text-[13px] font-medium border ${
-                    filter === tab.id
-                      ? "border-[#0d141a] bg-[#0d141a] text-white"
-                      : "border-[#d3d9e2] bg-white text-[#1d1e20] hover:border-[#0d141a]"
-                  }`}
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between lg:justify-end">
+              {/* Pill filter buttons */}
+              <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter lini kendaraan">
+                {FILTER_TABS.map((tab) => (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={filter === tab.id}
+                    onClick={() => setFilter(tab.id)}
+                    className={`btn-press rounded-full px-4 py-2 text-[13px] font-medium border ${
+                      filter === tab.id
+                        ? "border-[#0d141a] bg-[#0d141a] text-white"
+                        : "border-[#d3d9e2] bg-white text-[#1d1e20] hover:border-[#0d141a]"
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
+              </div>
+
+              {/* Pill Sort Select matching denzapluit.co.id */}
+              <div className="relative inline-flex items-center shrink-0">
+                <SlidersHorizontal className="pointer-events-none absolute left-3.5 h-3.5 w-3.5 text-[#0d141a]" />
+                <label htmlFor="catalog-sort" className="sr-only">
+                  Urutkan kendaraan
+                </label>
+                <select
+                  id="catalog-sort"
+                  value={sort}
+                  onChange={(e) => setSort(e.target.value as SortOption)}
+                  className="appearance-none rounded-full border border-[#0d141a] bg-white pl-9 pr-8 py-2 text-[13px] font-medium text-[#0d141a] cursor-pointer focus:outline-none"
                 >
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-
-            {/* Pill Sort Select matching denzapluit.co.id */}
-            <div className="relative inline-flex items-center shrink-0">
-              <SlidersHorizontal className="pointer-events-none absolute left-3.5 h-3.5 w-3.5 text-[#0d141a]" />
-              <label htmlFor="catalog-sort" className="sr-only">
-                Urutkan kendaraan
-              </label>
-              <select
-                id="catalog-sort"
-                value={sort}
-                onChange={(e) => setSort(e.target.value as SortOption)}
-                className="appearance-none rounded-full border border-[#0d141a] bg-white pl-9 pr-8 py-2 text-[13px] font-medium text-[#0d141a] cursor-pointer focus:outline-none"
-              >
-                <option value="default">Urutkan: Default</option>
-                <option value="price-asc">Harga Rendah – Tinggi</option>
-                <option value="price-desc">Harga Tinggi – Rendah</option>
-                <option value="range-desc">Jarak Tempuh Terjauh</option>
-              </select>
+                  <option value="default">Urutkan: Default</option>
+                  <option value="price-asc">Harga Rendah – Tinggi</option>
+                  <option value="price-desc">Harga Tinggi – Rendah</option>
+                  <option value="range-desc">Jarak Tempuh Terjauh</option>
+                </select>
+              </div>
             </div>
           </div>
-        </div>
+        </ScrollReveal>
 
         {/* Borderless, clean 4-column product grid (Denza Pluit visual DNA) */}
         <div className="mt-12 grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">

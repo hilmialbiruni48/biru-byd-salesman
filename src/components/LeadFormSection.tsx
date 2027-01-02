@@ -17,7 +17,7 @@ const INQUIRY_TYPES = [
 export function LeadFormSection() {
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
-  const [model, setModel] = useState("Denza D9");
+  const [model, setModel] = useState("Danza D9");
   const [inquiryType, setInquiryType] = useState<(typeof INQUIRY_TYPES)[number]>("Test Drive");
   const [notes, setNotes] = useState("");
   const [loading, setLoading] = useState(false);

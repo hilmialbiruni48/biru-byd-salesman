@@ -5,7 +5,7 @@ import { buildWhatsAppUrl } from "@/lib/utils";
 
 export function SiteFooter() {
   const waUrl = buildWhatsAppUrl(
-    "Halo Biru, saya ingin informasi harga dan ketersediaan unit BYD & Denza 2026 di HAKA AUTO."
+    "Halo Biru, saya ingin informasi harga dan ketersediaan unit BYD & Danza 2026 di HAKA AUTO."
   );
 
   return (
@@ -15,8 +15,19 @@ export function SiteFooter() {
           {/* Col 1: Brand & Head Office */}
           <div className="space-y-4">
             <div>
-              <h3 className="text-[20px] font-semibold tracking-[0.06em] text-white">
-                {SITE_CONFIG.brandName} &middot; {SITE_CONFIG.dealerGroup}
+              <h3 className="flex flex-wrap items-center gap-2.5 text-[20px] font-semibold tracking-[0.06em] text-white">
+                <img
+                  src="/images/byd-logo-white.png"
+                  alt="BYD"
+                  className="h-[16px] w-auto object-contain"
+                />
+                <span className="text-white/40">|</span>
+                <img
+                  src="/images/danza-logo.png"
+                  alt="Logo Danza"
+                  className="h-[22px] w-[22px] object-contain"
+                />
+                <span>DANZA &middot; {SITE_CONFIG.dealerGroup}</span>
               </h3>
               <p className="mt-1 text-[13px] font-medium text-white/75">
                 {SITE_CONFIG.legalEntity}

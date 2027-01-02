@@ -1,11 +1,11 @@
-# BYD & Denza 2026 — Biru (Head Office HAKA AUTO)
+# BYD & Danza 2026 — Biru (Head Office HAKA AUTO)
 
 Website penjualan dan *EV advisory* untuk **Biru — Head Office Representative & EV Advisory HAKA AUTO** (Cyber 2 Tower, Lantai 32, Kuningan, Jakarta Selatan). Dibangun dengan **Next.js (App Router, TypeScript)**, **Tailwind CSS**, dan siap terhubung penuh dengan **Supabase** serta **Vercel**.
 
 ## Fitur Utama
 - **Desain Minimal Luxury Showroom** terinspirasi gaya visual `denzapluit.co.id` (`#FFFFFF` bersih, `#1A2D3C` footer slate-navy, `#1D1E20` overlay hero, font `Montserrat`, tombol *pill*, tombol WhatsApp melayang `#008361`).
 - **Katalog Lengkap 2026** (11 model):
-  - **Denza Luxury**: Denza D9, Denza Z9 GT, Denza B5
+  - **Danza Luxury**: Danza D9, Danza Z9 GT, Danza B5
   - **BYD BEV**: Sealion 7, Seal, M6, Atto 3, Dolphin, Atto 1
   - **BYD PHEV / Super Hybrid DM-i**: M6 DM-i, TiTAN 7 DM
   - Dilengkapi filter kategori, urutan harga/jarak tempuh, dan halaman detail `/model/[slug]`.

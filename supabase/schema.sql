@@ -1,5 +1,5 @@
 -- =========================================================================
--- SKEMA DATABASE SUPABASE: BYD & DENZA 2026 — BIRU (HEAD OFFICE HAKA AUTO)
+-- SKEMA DATABASE SUPABASE: BYD & DANZA 2026 — BIRU (HEAD OFFICE HAKA AUTO)
 -- Jalankan file ini di Supabase Dashboard -> SQL Editor -> New Query
 -- =========================================================================
 
@@ -40,7 +40,7 @@ create table if not exists public.leads (
   full_name text not null check (char_length(full_name) between 2 and 120),
   phone text not null check (char_length(phone) between 8 and 25),
   email text,
-  interested_model text not null default 'Denza D9',
+  interested_model text not null default 'Danza D9',
   inquiry_type text not null default 'Retail / Pribadi' check (
     inquiry_type in ('Retail / Pribadi', 'VIP / Executive', 'Corporate / Fleet', 'Trade-In', 'Test Drive')
   ),
@@ -137,11 +137,11 @@ with check (true);
 insert into public.articles (title, slug, category, excerpt, content, cover_image, author_name, reading_time_min, is_published, is_featured, published_at)
 values
 (
-  'Denza D9 vs Toyota Alphard Hybrid 2026: Mana yang Lebih Ideal untuk Eksekutif?',
-  'denza-d9-vs-toyota-alphard-hybrid-2026',
+  'Danza D9 vs Toyota Alphard Hybrid 2026: Mana yang Lebih Ideal untuk Eksekutif?',
+  'danza-d9-vs-toyota-alphard-hybrid-2026',
   'Perbandingan EV',
-  'Membandingkan biaya kepemilikan, kenyamanan kabin baris kedua, dan efisiensi energi antara MPV listrik penuh Denza D9 dengan Alphard Hybrid.',
-  E'## Mengapa Segmen MPV Eksekutif Mulai Beralih ke Listrik Penuh?\n\nDi kelas MPV premium Rp 1 miliar ke atas, Toyota Alphard Hybrid telah lama menjadi tolok ukur kemapanan. Namun pada 2026, kehadiran **Denza D9** melalui jaringan resmi HAKA AUTO mengubah standar ekspektasi penumpang eksekutif.\n\n## Perbandingan Kunci di Lapangan\n\n- **Efisiensi Biaya Operasional**: Pengisian daya di rumah (wall charger) memangkas biaya energi harian hingga lebih dari 65% dibandingkan konsumsi bahan bakar bensin oktan tinggi.\n- **Ketenangan & Torsinya**: Motor listrik penuh menghasilkan kabin tanpa getaran mesin pembakaran, sangat terasa saat mobilitas padat di kawasan SCBD dan Kuningan.\n- **Fitur Kabin VIP**: Kursi captain seat dengan ventilasi, pijat elektrik, kulkas kabin terintegrasi, serta layar hiburan belakang sudah menjadi standar tanpa perlu modifikasi tambahan.\n\n## Rekomendasi Head Office\n\nUntuk kebutuhan direksi, operasional hotel bintang lima, maupun keluarga yang menginginkan *zero emission* dengan depresiasi energi terukur, Denza D9 memberikan *value proposition* yang sangat kuat. Jadwalkan sesi perbandingan langsung bersama Biru di area Kuningan atau *private test drive* ke kantor Anda.',
+  'Membandingkan biaya kepemilikan, kenyamanan kabin baris kedua, dan efisiensi energi antara MPV listrik penuh Danza D9 dengan Alphard Hybrid.',
+  E'## Mengapa Segmen MPV Eksekutif Mulai Beralih ke Listrik Penuh?\n\nDi kelas MPV premium Rp 1 miliar ke atas, Toyota Alphard Hybrid telah lama menjadi tolok ukur kemapanan. Namun pada 2026, kehadiran **Danza D9** melalui jaringan resmi HAKA AUTO mengubah standar ekspektasi penumpang eksekutif.\n\n## Perbandingan Kunci di Lapangan\n\n- **Efisiensi Biaya Operasional**: Pengisian daya di rumah (wall charger) memangkas biaya energi harian hingga lebih dari 65% dibandingkan konsumsi bahan bakar bensin oktan tinggi.\n- **Ketenangan & Torsinya**: Motor listrik penuh menghasilkan kabin tanpa getaran mesin pembakaran, sangat terasa saat mobilitas padat di kawasan SCBD dan Kuningan.\n- **Fitur Kabin VIP**: Kursi captain seat dengan ventilasi, pijat elektrik, kulkas kabin terintegrasi, serta layar hiburan belakang sudah menjadi standar tanpa perlu modifikasi tambahan.\n\n## Rekomendasi Head Office\n\nUntuk kebutuhan direksi, operasional hotel bintang lima, maupun keluarga yang menginginkan *zero emission* dengan depresiasi energi terukur, Danza D9 memberikan *value proposition* yang sangat kuat. Jadwalkan sesi perbandingan langsung bersama Biru di area Kuningan atau *private test drive* ke kantor Anda.',
   '/images/denza-d9-alt.jpg',
   'Biru — Head Office HAKA AUTO',
   4,
@@ -154,7 +154,7 @@ values
   'memahami-teknologi-dmi-byd-m6-dan-titan-7',
   'Edukasi Baterai & DM-i',
   'Solusi elektrifikasi tanpa range anxiety: bagaimana sistem Super Hybrid DM-i BYD menggabungkan rasa berkendara EV dengan jangkauan di atas 1.000 km.',
-  E'## Apa Itu BYD Super Hybrid DM-i?\n\nTidak semua pengemudi siap langsung menggunakan mobil listrik murni untuk perjalanan antarkota jarak jauh. Di sinilah **BYD M6 DM-i** dan **BYD TiTAN 7 DM** hadir sebagai jembatan paling rasional.\n\n## Cara Kerja Singkat\n\nBerbeda dari hybrid konvensional yang mesin bensinnya selalu dominan, sistem DM-i memprioritaskan **motor listrik** sebagai penggerak utama di kecepatan kota. Hasilnya:\n\n- Tarikan instan dan halus layaknya BEV.\n- Konsumsi bahan bakar tetap sangat rendah ketika baterai berada pada mode hybrid.\n- Kapasitas pengisian daya eksternal (PHEV) memungkinkan perjalanan harian kantor sepenuhnya bebas bensin.\n\n## Kapan Sebaiknya Memilih BEV vs DM-i?\n\nPilih **BEV (M6 EV, Atto 3, Seal, Sealion 7, Denza D9)** jika rute mayoritas berada di Jabodetabek dan kota besar dengan akses charging rumah. Pilih **DM-i (M6 DM-i atau TiTAN 7 DM)** jika Anda rutin menempuh perjalanan lintas provinsi dengan fleksibilitas maksimal.',
+  E'## Apa Itu BYD Super Hybrid DM-i?\n\nTidak semua pengemudi siap langsung menggunakan mobil listrik murni untuk perjalanan antarkota jarak jauh. Di sinilah **BYD M6 DM-i** dan **BYD TiTAN 7 DM** hadir sebagai jembatan paling rasional.\n\n## Cara Kerja Singkat\n\nBerbeda dari hybrid konvensional yang mesin bensinnya selalu dominan, sistem DM-i memprioritaskan **motor listrik** sebagai penggerak utama di kecepatan kota. Hasilnya:\n\n- Tarikan instan dan halus layaknya BEV.\n- Konsumsi bahan bakar tetap sangat rendah ketika baterai berada pada mode hybrid.\n- Kapasitas pengisian daya eksternal (PHEV) memungkinkan perjalanan harian kantor sepenuhnya bebas bensin.\n\n## Kapan Sebaiknya Memilih BEV vs DM-i?\n\nPilih **BEV (M6 EV, Atto 3, Seal, Sealion 7, Danza D9)** jika rute mayoritas berada di Jabodetabek dan kota besar dengan akses charging rumah. Pilih **DM-i (M6 DM-i atau TiTAN 7 DM)** jika Anda rutin menempuh perjalanan lintas provinsi dengan fleksibilitas maksimal.',
   '/images/byd-m6-dmi.jpg',
   'Biru — Head Office HAKA AUTO',
   5,
@@ -176,3 +176,82 @@ values
   now() - interval '10 days'
 )
 on conflict (slug) do nothing;
+
+-- =========================================================================
+-- 6. CMS Pengaturan Website (site_settings) & Override Katalog (vehicle_overrides)
+-- =========================================================================
+
+create table if not exists public.site_settings (
+  id integer primary key default 1 check (id = 1),
+  advisor_name text not null default 'Biru',
+  advisor_title text not null default 'Head Office Representative & EV Advisory',
+  advisor_tagline text not null default 'Bukan sekadar penjualan unit—pendampingan langsung dari kantor pusat HAKA AUTO untuk pembelian retail, VIP, konsultasi benchmark produk, hingga pengadaan corporate fleet.',
+  hero_eyebrow text not null default 'HAKA AUTO · HEAD OFFICE JAKARTA',
+  hero_subtitle text not null default 'Solusi pembelian retail, VIP, perbandingan benchmark kompetitor, hingga pengadaan corporate fleet langsung dari kantor pusat.',
+  phone_display text not null default '0895-3925-25133',
+  whatsapp_number text not null default '62895392525133',
+  email_display text not null default 'hilmi.albiruni@hakaauto.co.id',
+  head_office_address text not null default 'Cyber 2 Tower, Lantai 32, Jl. H.R. Rasuna Said X-5 No. 13, Kuningan Timur, Setiabudi, Jakarta Selatan',
+  highlights jsonb not null default '["Akses alokasi unit & jadwal delivery prioritas langsung dari Head Office","Konsultasi objektif perbandingan BYD & Danza terhadap kompetitor sekelasnya","Solusi pembiayaan fleksibel: Reguler, Bunga 0%, 50:50, hingga Balloon Payment","Skema khusus pengadaan corporate fleet & eksekutif dengan layanan 3S+ nasional","Private test drive langsung ke rumah atau kantor Anda di area Jabodetabek"]'::jsonb,
+  promos jsonb not null default '["Program Balloon Payment (cicilan bulanan ringan)","Skema Pembayaran 50:50 tenor 1 tahun","Program Bunga Spesial mulai 0%*","Gratis Kaca Film V-Kool (varian tertentu)*","Gratis Wall Charger & Portable Charger*","Free Maintenance & Garansi Baterai Blade*"]'::jsonb,
+  updated_at timestamptz not null default now()
+);
+
+drop trigger if exists set_site_settings_updated_at on public.site_settings;
+create trigger set_site_settings_updated_at
+before update on public.site_settings
+for each row execute function public.handle_updated_at();
+
+alter table public.site_settings enable row level security;
+
+drop policy if exists "Public read site_settings" on public.site_settings;
+create policy "Public read site_settings"
+on public.site_settings for select to anon, authenticated using (true);
+
+drop policy if exists "Authenticated update site_settings" on public.site_settings;
+create policy "Authenticated update site_settings"
+on public.site_settings for update to authenticated using (true) with check (true);
+
+drop policy if exists "Authenticated insert site_settings" on public.site_settings;
+create policy "Authenticated insert site_settings"
+on public.site_settings for insert to authenticated with check (true);
+
+insert into public.site_settings (id) values (1) on conflict (id) do nothing;
+
+create table if not exists public.vehicle_overrides (
+  slug text primary key check (slug ~ '^[a-z0-9-]+$'),
+  starting_price bigint not null check (starting_price >= 0),
+  booking_fee bigint not null default 10000000 check (booking_fee >= 0),
+  badge text not null check (badge in ('FLAGSHIP', 'BARU', 'PHEV DM-i', 'POPULER', 'PREMIUM')),
+  tagline text not null check (char_length(tagline) between 5 and 240),
+  advisor_note text not null check (char_length(advisor_note) between 5 and 600),
+  is_featured boolean not null default false,
+  updated_at timestamptz not null default now()
+);
+
+drop trigger if exists set_vehicle_overrides_updated_at on public.vehicle_overrides;
+create trigger set_vehicle_overrides_updated_at
+before update on public.vehicle_overrides
+for each row execute function public.handle_updated_at();
+
+alter table public.vehicle_overrides enable row level security;
+
+drop policy if exists "Public read vehicle_overrides" on public.vehicle_overrides;
+create policy "Public read vehicle_overrides"
+on public.vehicle_overrides for select to anon, authenticated using (true);
+
+drop policy if exists "Authenticated insert vehicle_overrides" on public.vehicle_overrides;
+create policy "Authenticated insert vehicle_overrides"
+on public.vehicle_overrides for insert to authenticated with check (true);
+
+drop policy if exists "Authenticated update vehicle_overrides" on public.vehicle_overrides;
+create policy "Authenticated update vehicle_overrides"
+on public.vehicle_overrides for update to authenticated using (true) with check (true);
+
+drop policy if exists "Authenticated delete vehicle_overrides" on public.vehicle_overrides;
+create policy "Authenticated delete vehicle_overrides"
+on public.vehicle_overrides for delete to authenticated using (true);
+
+drop policy if exists "Authenticated delete leads" on public.leads;
+create policy "Authenticated delete leads"
+on public.leads for delete to authenticated using (true);

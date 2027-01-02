@@ -43,7 +43,7 @@ export function ComparisonWorkbench({ initialModelSlug }: ComparisonWorkbenchPro
       <div className="flex flex-col gap-4 rounded-2xl border border-[#e2e6ec] bg-white p-5 sm:p-6 md:flex-row md:items-center md:justify-between">
         <div>
           <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5b6570]">
-            Pilih Model BYD / Denza sebagai Acuan
+            Pilih Model BYD / Danza sebagai Acuan
           </span>
           <h2 className="mt-1 text-[20px] font-semibold text-[#0d141a]">
             {vehicle.name} vs Pesaing Kompetitif ({vehicle.segment})
@@ -78,7 +78,7 @@ export function ComparisonWorkbench({ initialModelSlug }: ComparisonWorkbenchPro
                 Parameter Benchmark
               </th>
 
-              {/* Featured BYD/Denza Column */}
+              {/* Featured BYD/Danza Column */}
               <th className="w-[26%] bg-[#1a2d3c] p-5 text-white align-top">
                 <span className="inline-block bg-white/15 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-white">
                   {vehicle.brand} &middot; Pilihan Utama

@@ -20,14 +20,14 @@ export interface ArticleRecord {
 export const SEED_ARTICLES: ArticleRecord[] = [
   {
     id: "seed-1",
-    title: "Denza D9 vs Toyota Alphard Hybrid 2026: Mana yang Lebih Ideal untuk Eksekutif?",
-    slug: "denza-d9-vs-toyota-alphard-hybrid-2026",
+    title: "Danza D9 vs Toyota Alphard Hybrid 2026: Mana yang Lebih Ideal untuk Eksekutif?",
+    slug: "danza-d9-vs-toyota-alphard-hybrid-2026",
     category: "Perbandingan EV",
     excerpt:
-      "Membandingkan biaya kepemilikan, kenyamanan kabin baris kedua, dan efisiensi energi antara MPV listrik penuh Denza D9 dengan Alphard Hybrid.",
+      "Membandingkan biaya kepemilikan, kenyamanan kabin baris kedua, dan efisiensi energi antara MPV listrik penuh Danza D9 dengan Alphard Hybrid.",
     content: `## Mengapa Segmen MPV Eksekutif Mulai Beralih ke Listrik Penuh?
 
-Di kelas MPV premium Rp 1 miliar ke atas, Toyota Alphard Hybrid telah lama menjadi tolok ukur kemapanan. Namun pada 2026, kehadiran **Denza D9** melalui jaringan resmi HAKA AUTO mengubah standar ekspektasi penumpang eksekutif.
+Di kelas MPV premium Rp 1 miliar ke atas, Toyota Alphard Hybrid telah lama menjadi tolok ukur kemapanan. Namun pada 2026, kehadiran **Danza D9** melalui jaringan resmi HAKA AUTO mengubah standar ekspektasi penumpang eksekutif.
 
 ## Perbandingan Kunci di Lapangan
 
@@ -37,7 +37,7 @@ Di kelas MPV premium Rp 1 miliar ke atas, Toyota Alphard Hybrid telah lama menja
 
 ## Rekomendasi Head Office
 
-Untuk kebutuhan direksi, operasional hotel bintang lima, maupun keluarga yang menginginkan *zero emission* dengan biaya energi terukur, Denza D9 memberikan *value proposition* yang sangat kuat. Jadwalkan sesi perbandingan langsung bersama Biru di area Kuningan atau *private test drive* ke kantor Anda.`,
+Untuk kebutuhan direksi, operasional hotel bintang lima, maupun keluarga yang menginginkan *zero emission* dengan biaya energi terukur, Danza D9 memberikan *value proposition* yang sangat kuat. Jadwalkan sesi perbandingan langsung bersama Biru di area Kuningan atau *private test drive* ke kantor Anda.`,
     cover_image: "/images/denza-d9.jpg",
     author_name: "Biru — Head Office HAKA AUTO",
     reading_time_min: 4,
@@ -68,7 +68,7 @@ Berbeda dari hybrid konvensional yang mesin bensinnya selalu dominan, sistem DM-
 
 ## Kapan Sebaiknya Memilih BEV vs DM-i?
 
-Pilih **BEV (M6 EV, Atto 3, Seal, Sealion 7, Denza D9)** jika rute mayoritas berada di Jabodetabek dan kota besar dengan akses charging rumah. Pilih **DM-i (M6 DM-i atau TiTAN 7 DM)** jika Anda rutin menempuh perjalanan lintas provinsi dengan fleksibilitas maksimal.`,
+Pilih **BEV (M6 EV, Atto 3, Seal, Sealion 7, Danza D9)** jika rute mayoritas berada di Jabodetabek dan kota besar dengan akses charging rumah. Pilih **DM-i (M6 DM-i atau TiTAN 7 DM)** jika Anda rutin menempuh perjalanan lintas provinsi dengan fleksibilitas maksimal.`,
     cover_image: "/images/byd-m6-dmi.jpg",
     author_name: "Biru — Head Office HAKA AUTO",
     reading_time_min: 5,

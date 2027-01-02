@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { buildWhatsAppUrl } from "@/lib/utils";
+import { ScrollProgressBar } from "./ScrollProgressBar";
 
 const NAV_ITEMS = [
   { href: "/", label: "Beranda" },
@@ -29,7 +30,7 @@ export function SiteHeader() {
   }, []);
 
   const waUrl = buildWhatsAppUrl(
-    `Halo Biru (Head Office HAKA AUTO), saya ingin konsultasi unit BYD / Denza 2026.`
+    `Halo Biru (Head Office HAKA AUTO), saya ingin konsultasi unit BYD / Danza 2026.`
   );
 
   const isActive = (href: string) => {
@@ -47,16 +48,29 @@ export function SiteHeader() {
       }`}
     >
       <div className="mx-auto flex h-[80px] max-w-[1320px] items-center justify-between px-5 sm:px-8 lg:px-10">
-        {/* Left: Minimalist Emblem & Brand Lockup */}
+        {/* Left: Biru Profile Avatar & Official BYD | DANZA Lockup */}
         <Link href="/" className="flex items-center gap-3 group shrink-0">
-          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#0d141a] bg-[#0d141a] text-white text-xs font-semibold tracking-wider transition-transform duration-200 group-hover:scale-105">
-            HA
-          </span>
+          <img
+            src="/images/biru-avatar.jpg"
+            alt={`Foto profil ${SITE_CONFIG.advisorName}`}
+            className="h-10 w-10 rounded-full border border-[#d3d9e2] bg-[#f4f5f6] object-cover object-top transition-transform duration-200 group-hover:scale-105"
+          />
           <div className="leading-tight">
-            <div className="text-[13px] font-semibold tracking-[0.14em] text-[#0d141a]">
-              BYD &middot; DENZA
+            <div className="flex items-center gap-1.5 text-[13px] font-semibold tracking-[0.14em] text-[#0d141a]">
+              <img
+                src="/images/byd-logo.png"
+                alt="BYD"
+                className="h-[13px] w-auto object-contain"
+              />
+              <span className="text-[#9aa3b0]">|</span>
+              <img
+                src="/images/danza-logo.png"
+                alt="Logo Danza"
+                className="h-[16px] w-[16px] object-contain"
+              />
+              <span>DANZA</span>
             </div>
-            <div className="text-[11px] font-medium tracking-[0.12em] text-[#5b6570]">
+            <div className="mt-0.5 text-[10px] sm:text-[11px] font-medium tracking-[0.12em] text-[#5b6570]">
               {SITE_CONFIG.dealerGroup} &middot; HEAD OFFICE
             </div>
           </div>
@@ -79,16 +93,8 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        {/* Right: Admin subtle link + Consultation CTA */}
-        <div className="hidden lg:flex items-center gap-4 shrink-0">
-          <Link
-            href="/admin"
-            className={`text-[13px] font-medium transition-colors hover:text-[#0d141a] ${
-              pathname.startsWith("/admin") ? "text-[#0d141a] underline underline-offset-4" : "text-[#5b6570]"
-            }`}
-          >
-            Kelola Artikel
-          </Link>
+        {/* Right: Consultation CTA */}
+        <div className="hidden lg:flex items-center shrink-0">
           <a
             href={waUrl}
             target="_blank"
@@ -130,13 +136,6 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
-            <Link
-              href="/admin"
-              onClick={() => setMenuOpen(false)}
-              className="rounded-lg px-3 py-3 text-[15px] text-[#5b6570] hover:bg-[#f5f6f8]"
-            >
-              Kelola Artikel (Admin)
-            </Link>
             <a
               href={waUrl}
               target="_blank"
@@ -150,6 +149,7 @@ export function SiteHeader() {
           </nav>
         </div>
       )}
+      <ScrollProgressBar />
     </header>
   );
 }

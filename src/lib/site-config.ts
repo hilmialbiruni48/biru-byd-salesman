@@ -1,5 +1,5 @@
 export const SITE_CONFIG = {
-  brandName: "BYD & DENZA",
+  brandName: "BYD & DANZA",
   dealerGroup: "HAKA AUTO",
   legalEntity: "PT Bumi Hijau Motor (HAKA AUTO)",
   advisorName: "Biru",
@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   phoneDisplay: "0895-3925-25133",
   phoneRaw: "0895392525133",
   whatsappNumber: "62895392525133",
-  emailDisplay: "biru@hakaauto.co.id",
+  emailDisplay: "hilmi.albiruni@hakaauto.co.id",
   headOfficeAddress:
     "Cyber 2 Tower, Lantai 32, Jl. H.R. Rasuna Said X-5 No. 13, Kuningan Timur, Setiabudi, Jakarta Selatan",
   operationalHours: [
@@ -19,7 +19,7 @@ export const SITE_CONFIG = {
   mapsEmbedQuery: "Cyber+2+Tower+Kuningan+Jakarta+Selatan",
   highlights: [
     "Akses alokasi unit & jadwal delivery prioritas langsung dari Head Office",
-    "Konsultasi objektif perbandingan BYD & Denza terhadap kompetitor sekelasnya",
+    "Konsultasi objektif perbandingan BYD & Danza terhadap kompetitor sekelasnya",
     "Solusi pembiayaan fleksibel: Reguler, Bunga 0%, 50:50, hingga Balloon Payment",
     "Skema khusus pengadaan corporate fleet & eksekutif dengan layanan 3S+ nasional",
     "Private test drive langsung ke rumah atau kantor Anda di area Jabodetabek",

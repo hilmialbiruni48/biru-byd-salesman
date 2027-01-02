@@ -64,7 +64,7 @@ export function CreditCalculator({
   );
 
   // Estimasi penghematan energi bulanan vs mobil bensin rata-rata Rp 1.150/km
-  const iceMonthlyCost = monthlyKm * (selectedVehicle.brand === "DENZA" ? 1350 : 950);
+  const iceMonthlyCost = monthlyKm * (selectedVehicle.brand === "DANZA" ? 1350 : 950);
   const evMonthlyCost = monthlyKm * selectedVehicle.energyCostPerKm;
   const monthlySavings = Math.max(0, iceMonthlyCost - evMonthlyCost);
 

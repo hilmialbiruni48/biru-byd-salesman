@@ -6,7 +6,7 @@ import { SITE_CONFIG } from "@/lib/site-config";
 
 export function FloatingWhatsApp() {
   const url = buildWhatsAppUrl(
-    `Halo ${SITE_CONFIG.advisorName}, saya ingin info promo, simulasi kredit, atau jadwal test drive BYD & Denza 2026.`
+    `Halo ${SITE_CONFIG.advisorName}, saya ingin info promo, simulasi kredit, atau jadwal test drive BYD & Danza 2026.`
   );
 
   return (

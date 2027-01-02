@@ -1,4 +1,4 @@
-export type VehicleBrand = "DENZA" | "BYD";
+export type VehicleBrand = "DANZA" | "BYD";
 export type PowertrainType = "BEV" | "PHEV DM-i";
 export type VehicleSegment =
   | "Luxury MPV"
@@ -68,9 +68,9 @@ export interface VehicleModel {
 
 export const VEHICLES: VehicleModel[] = [
   {
-    slug: "denza-d9",
-    brand: "DENZA",
-    name: "Denza D9",
+    slug: "danza-d9",
+    brand: "DANZA",
+    name: "Danza D9",
     badge: "FLAGSHIP",
     segment: "Luxury MPV",
     powertrain: "BEV",
@@ -78,7 +78,7 @@ export const VEHICLES: VehicleModel[] = [
     bookingFee: 50_000_000,
     tagline: "Standar baru MPV listrik kelas eksekutif untuk keluarga & direksi.",
     summary:
-      "Denza D9 menghadirkan ruang kabin senyap berbalut kulit premium, kursi baris kedua VIP dengan fitur pijat & ventilasi, serta efisiensi penuh energi listrik tanpa kompromi prestise.",
+      "Danza D9 menghadirkan ruang kabin senyap berbalut kulit premium, kursi baris kedua VIP dengan fitur pijat & ventilasi, serta efisiensi penuh energi listrik tanpa kompromi prestise.",
     image: "/images/denza-d9.jpg",
     gallery: ["/images/denza-d9.jpg", "/images/denza-d9-rear.jpg", "/images/denza-d9-alt.jpg"],
     featured: true,
@@ -100,7 +100,7 @@ export const VEHICLES: VehicleModel[] = [
     ],
     variants: [
       {
-        name: "Denza D9 EV (Reguler)",
+        name: "Danza D9 EV (Reguler)",
         priceOtr: 950_000_000,
         rangeKm: 600,
         rangeCycle: "NEDC",
@@ -109,7 +109,7 @@ export const VEHICLES: VehicleModel[] = [
         drivetrain: "FWD",
       },
       {
-        name: "Denza D9 EV Executive",
+        name: "Danza D9 EV Executive",
         priceOtr: 1_080_000_000,
         rangeKm: 600,
         rangeCycle: "NEDC",
@@ -118,7 +118,7 @@ export const VEHICLES: VehicleModel[] = [
         drivetrain: "FWD",
       },
       {
-        name: "Denza D9 Premium Upgrade",
+        name: "Danza D9 Premium Upgrade",
         priceOtr: 1_200_000_000,
         rangeKm: 620,
         rangeCycle: "NEDC",
@@ -156,16 +156,16 @@ export const VEHICLES: VehicleModel[] = [
         chargingOrEfficiency: "DC Fast Charging hingga 205 kW",
         energyCostPerKm: 340,
         strengths: ["Performa AWD sangat buas", "Desain eksterior sangat berani"],
-        tradeoffs: ["Harga hampir 2× lipat Denza D9", "Populasi & jaringan layanan masih terbatas"],
+        tradeoffs: ["Harga hampir 2× lipat Danza D9", "Populasi & jaringan layanan masih terbatas"],
       },
     ],
     advisorNote:
-      "Untuk eksekutif maupun perusahaan, Denza D9 memberikan pengalaman kabin sekelas MPV Rp 1,7 M dengan investasi jauh lebih rasional dan biaya operasional ±65% lebih hemat.",
+      "Untuk eksekutif maupun perusahaan, Danza D9 memberikan pengalaman kabin sekelas MPV Rp 1,7 M dengan investasi jauh lebih rasional dan biaya operasional ±65% lebih hemat.",
   },
   {
-    slug: "denza-z9-gt",
-    brand: "DENZA",
-    name: "Denza Z9 GT",
+    slug: "danza-z9-gt",
+    brand: "DANZA",
+    name: "Danza Z9 GT",
     badge: "FLAGSHIP",
     segment: "Luxury GT",
     powertrain: "BEV",
@@ -173,7 +173,7 @@ export const VEHICLES: VehicleModel[] = [
     bookingFee: 50_000_000,
     tagline: "Grand Tourer shooting-brake bertenaga tri-motor dengan teknologi e³ Platform.",
     summary:
-      "Ikon puncak inovasi Denza. Menyatukan siluet shooting-brake Eropa, manuver roda belakang independen, dan akselerasi kelas supercar dalam keheningan kabin limousine.",
+      "Ikon puncak inovasi Danza. Menyatukan siluet shooting-brake Eropa, manuver roda belakang independen, dan akselerasi kelas supercar dalam keheningan kabin limousine.",
     image: "/images/denza-z9-gt.jpg",
     gallery: ["/images/denza-z9-gt.jpg", "/images/hero-z9gt.jpg", "/images/denza-z9-rear.jpg"],
     featured: true,
@@ -195,7 +195,7 @@ export const VEHICLES: VehicleModel[] = [
     ],
     variants: [
       {
-        name: "Denza Z9 GT Flagship AWD",
+        name: "Danza Z9 GT Flagship AWD",
         priceOtr: 2_250_000_000,
         rangeKm: 630,
         rangeCycle: "CLTC",
@@ -240,9 +240,9 @@ export const VEHICLES: VehicleModel[] = [
       "Z9 GT bukan sekadar mobil listrik cepat — ini statement teknologi bagi kolektor dan pemimpin bisnis yang menginginkan keunikan di atas sedan mewah konvensional.",
   },
   {
-    slug: "denza-b5",
-    brand: "DENZA",
-    name: "Denza B5",
+    slug: "danza-b5",
+    brand: "DANZA",
+    name: "Danza B5",
     badge: "BARU",
     segment: "Luxury SUV",
     powertrain: "PHEV DM-i",
@@ -250,7 +250,7 @@ export const VEHICLES: VehicleModel[] = [
     bookingFee: 50_000_000,
     tagline: "SUV mewah berkarakter off-road dengan platform DMO Super Hybrid.",
     summary:
-      "Dirancang untuk medan urban hingga eksplorasi ekstrem, Denza B5 menggabungkan bodi tegas ikonik, kenyamanan kabin premium, dan jangkauan panjang sistem hybrid plug-in DMO.",
+      "Dirancang untuk medan urban hingga eksplorasi ekstrem, Danza B5 menggabungkan bodi tegas ikonik, kenyamanan kabin premium, dan jangkauan panjang sistem hybrid plug-in DMO.",
     image: "/images/denza-b5.jpg",
     featured: true,
     featuredLabel: "Tanya Spesifikasi",
@@ -271,7 +271,7 @@ export const VEHICLES: VehicleModel[] = [
     ],
     variants: [
       {
-        name: "Denza B5 DMO (Estimasi / Pre-Order)",
+        name: "Danza B5 DMO (Estimasi / Pre-Order)",
         priceOtr: 1_350_000_000,
         rangeKm: 1200,
         rangeCycle: "CLTC",
@@ -309,11 +309,11 @@ export const VEHICLES: VehicleModel[] = [
         chargingOrEfficiency: "BBM ±7–9 km/L",
         energyCostPerKm: 1750,
         strengths: ["Citra ikon off-road Inggris", "Prestise tinggi"],
-        tradeoffs: ["Biaya kepemilikan & pajak sangat tinggi", "Harga lebih dari 2× lipat Denza B5"],
+        tradeoffs: ["Biaya kepemilikan & pajak sangat tinggi", "Harga lebih dari 2× lipat Danza B5"],
       },
     ],
     advisorNote:
-      "Denza B5 hadir bagi penggemar SUV tangguh yang ingin torsi besar, kabin senyap harian, dan tidak khawatir mengisi daya saat touring lintas pulau.",
+      "Danza B5 hadir bagi penggemar SUV tangguh yang ingin torsi besar, kabin senyap harian, dan tidak khawatir mengisi daya saat touring lintas pulau.",
   },
   {
     slug: "byd-sealion-7",

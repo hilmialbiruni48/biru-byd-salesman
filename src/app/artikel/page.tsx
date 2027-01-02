@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Artikel & Insight EV 2026",
   description:
-    "Kumpulan review model BYD & Denza, perbandingan kompetitor, edukasi baterai Blade & teknologi Super Hybrid DM-i, serta panduan pembiayaan dari Head Office HAKA AUTO.",
+    "Kumpulan review model BYD & Danza, perbandingan kompetitor, edukasi baterai Blade & teknologi Super Hybrid DM-i, serta panduan pembiayaan dari Head Office HAKA AUTO.",
 };
 
 export default async function ArtikelPage() {
@@ -28,7 +28,7 @@ export default async function ArtikelPage() {
             </h1>
             <p className="mt-3 text-[15px] text-[#5b6570]">
               Panduan mendalam, perbandingan kompetitif, dan pembaruan program pembiayaan BYD &amp;
-              Denza yang ditulis langsung untuk membantu keputusan Anda.
+              Danza yang ditulis langsung untuk membantu keputusan Anda.
             </p>
           </div>
           <Link
